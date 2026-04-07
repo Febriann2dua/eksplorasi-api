@@ -1,0 +1,78 @@
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    background-color: #121212; 
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    margin: 0;
+}
+
+h2 { margin-bottom: 30px; text-transform: uppercase; letter-spacing: 2px; color: #fdd835; }
+
+.area-pencarian { display: flex; gap: 10px; margin-bottom: 40px; }
+
+input { 
+    padding: 12px 16px; width: 250px; border-radius: 8px; 
+    border: 2px solid #333; background-color: #1e1e1e;
+    color: white; font-size: 16px; outline: none; transition: 0.3s;
+}
+
+input:focus { border-color: #fdd835; }
+
+button { 
+    padding: 12px 20px; cursor: pointer; border-radius: 8px; 
+    background-color: #fdd835; color: #121212; border: none; 
+    font-weight: bold; font-size: 16px; transition: 0.3s;
+}
+
+button:hover { background-color: #fbc02d; transform: scale(1.05); }
+
+.kartu { 
+    background: linear-gradient(145deg, #1e1e1e, #2a2a2a);
+    border: 1px solid #444; padding: 25px; border-radius: 16px; 
+    width: 220px; text-align: center; box-shadow: 0 10px 20px rgba(0,0,0,0.5); 
+    transition: 0.3s;
+}
+
+.kartu:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(253, 216, 53, 0.2); }
+
+.kartu h3 { margin: 0 0 15px 0; letter-spacing: 1px; color: #fdd835; }
+
+img { width: 140px; filter: drop-shadow(0 5px 5px rgba(0,0,0,0.5)); }
+
+.kartu p { background-color: rgba(0,0,0,0.3); padding: 8px; border-radius: 6px; margin-top: 15px; font-size: 14px; }
+
+.garis-pembatas { margin-top: 50px; border: 1px solid #333; width: 80%; }
+
+.judul-gudang { margin-top: 30px; font-size: 18px; color: #ccc; }
+
+/* Tata Letak Gudang Koleksi (Grid Menyamping) */
+#gudang-koleksi {
+    display: flex;         /* Mengubah mode tumpukan vertikal menjadi kotak fleksibel */
+    flex-wrap: wrap;       /* Jika layarnya tidak muat, kartu akan otomatis turun ke baris baru (tidak gepeng) */
+    gap: 20px;             /* Memberi jarak 20 pixel antar kartu */
+    justify-content: center; /* Memastikan semua kartu berada tepat di tengah layar */
+    padding-bottom: 50px;
+    width: 100%;
+    max-width: 1200px;     /* Membatasi lebar maksimal agar tidak terlalu melebar di layar besar */
+}
+
+#btn-reset {
+    background-color: #444; /* Warna awal abu-abu agar tidak terlalu mengganggu */
+    color: #ff5252;
+    border: 1px solid #ff5252;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#btn-reset:hover {
+    background-color: #ff5252; /* Berubah merah saat disorot */
+    color: white;
+    transform: scale(1.05);
+}

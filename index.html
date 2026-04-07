@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pencarian API Dinamis & Gacha</title>
+    <link rel="icon" href="data:,">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Pencarian & Gacha Karakter</h2>
+    
+    <div class="area-pencarian">
+        <input type="text" id="input-nama" placeholder="Ketik nama (misal: ditto, mew)">
+        <button onclick="cariData()">Cari</button>
+        <button onclick="gachaKarakter()" id="btn-gacha">🎲 Pull Gacha!</button>
+    </div>
+
+    <div id="wadah-data"></div>
+
+    <hr class="garis-pembatas">
+
+    <h2 class="judul-gudang">Gudang Koleksi Saya</h2>
+    
+    <button id="btn-reset" onclick="resetKoleksi()">🗑️ Kosongkan Gudang</button>
+    
+    <div id="gudang-koleksi"></div>
+    
+    <div id="gudang-koleksi"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
